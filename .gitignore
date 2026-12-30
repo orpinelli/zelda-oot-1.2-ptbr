@@ -1,0 +1,16 @@
+# nunca enviar jogos
+*.nds
+*.srl
+*.z64
+*.n64
+*.v64
+*.bin
+*.cue
+*.iso
+*.zip
+*.7z
+*.sav
+*.srm
+*.ppf
+build/
+__pycache__/
